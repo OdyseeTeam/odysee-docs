@@ -12,7 +12,7 @@ jobs:
 
     strategy:
       matrix:
-        node-version: [18.x]
+        node-version: [24.x]
 
     steps:
       - uses: actions/checkout@v4
@@ -23,5 +23,7 @@ jobs:
           cache: "npm"
       - name: Install dependencies
         run: npm ci
+      - name: Check dependency compatibility
+        run: node --test scripts/dependency-compat.test.cjs
       - name: Build
         run: npm run build

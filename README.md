@@ -27,7 +27,7 @@ Go to the website to interact with the documentation.
 #### Prerequisites
 
 - [Git](https://git-scm.com/downloads)
-- [Node.js](https://nodejs.org/en/download/) (v16 required)
+- [Node.js](https://nodejs.org/en/download/) (v22.13.0 or later, v24 used in CI)
 - [npm](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
 
 1. Clone (or [fork](https://help.github.com/articles/fork-a-repo/)) this repository: `git clone https://github.com/OdyseeTeam/odysee-docs`
@@ -38,7 +38,7 @@ Go to the website to interact with the documentation.
 #### Deploy the web app (_experimental_)
 
 1. Create a server with a domain name and a reverse proxy https to port 3000.
-2. Install pm2, node v16, npm
+2. Install pm2, Node.js v24, and npm
 3. Clone this repo
 4. Run `npm install` to install
 5. Run `npm run build` to build
